@@ -1,3 +1,5 @@
+![Downloads](https://img.shields.io/github/downloads/david-soliar/Repeater/total)
+
 # Repeater
 
 A lightweight cross-platform input repeater with a trigger-based activation.
